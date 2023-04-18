@@ -15,7 +15,7 @@ Table 1 Information Collected by various sources
 |10|Sensors|| It is needed to detect the presence of paper, position of the punching mechanism etc|https://www.mdpi.com/journal/sensors|
 |11|Actuators|| It is a device that produces a motion by converting energy and signals going into the system|https://www.reac-group.com/en_en/facts/actuators/what-is-an-actuator/|
 |12|Printed Circuit Board (PCB)|| It is a medium used in electrical and electronic engineering to connect electronic components to one another in a controlled manner.|https://en.wikipedia.org/wiki/Printed_circuit_board|
-|13||ROLLERS|  It supports the sheet passing through them.|https://www.irjet.net/archives/V7/i5/IRJET-V7I543.pdf|
+|13||Rollers|  It supports the sheet passing through them.|https://www.irjet.net/archives/V7/i5/IRJET-V7I543.pdf|
 |14|LED|| It works on the principle of Electroluminescence|https://byjus.com/physics/light-emitting-diode/|
 |15||Double Acting Cylinder|The plunger retracts when hydraulic fluid is pumped under high pressure into the top port, forcing the plunger back to its original position.|https://blog.enerpac.com/single-acting-vs-double-acting-hydraulic-cylinders/|
 |16|Resistors||The resistor absorbs the electrical energy in the process where it acts as a hindrance to the flow of electricity.|https://instrumentationtools.com/resistors-principle-applications/|
